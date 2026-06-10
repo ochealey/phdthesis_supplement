@@ -31,7 +31,7 @@ Then:
         
 Outputs:
     - an XLSX file with a table containing the following information, for each sequence:
-        - length of the sequence, including Ns ('Length')
+        - length of the sequence, including Ns ('Query Length')
         - N-adjusted length of the sequence ('N-Adjusted Length')
         - coverage of the sequence by repetitive elements ('Query Coverage')
         - percentage coverage of the sequence, using length including Ns ('% Coverage')
