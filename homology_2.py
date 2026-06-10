@@ -10,7 +10,7 @@ Takes as input:
     - the value to treat as negative (i.e. no hit was found) in the table of BLAST hits
         NOTE: use 'n/a' if empty cells should be considered negative values
     - CSV or XLSX file containing sequences that are expected to be homologous with the following structure:
-        - each column is a list of sequences that are expected to be homologous. Every sequence a given column is homologous with 
+        - each column is a list of sequences that are expected to be homologous. Every sequence in a given column is homologous with 
             every other sequence in the column. In other words, if two sequences show a BLAST hit and are in the same column in
             this file, then their hit will be considered expected.
         - no columns should have headers
