@@ -4,7 +4,7 @@
 
 Takes as input:
     - TXT, tab-delimited file containing a list of the names of all species
-        NOTE: the names are therefore assumed to be of the format 'genus_species'.
+        NOTE: the names are assumed to be of the format 'genus_species'.
         NOTE: the tab-separated traits file produced for use in BayesTraits by the 'scoring_1' programs is suitable for this
     - a folder to put the output file
 To change inputs, see USER INPUTS section.
